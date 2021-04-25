@@ -5,7 +5,7 @@ The process is incredibly easy !
 
 That's it ! you are ready to go
 
-You can now start to place some projectors
+[You can now place some projectors](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Projectors)
 
 Or you can admire your beautiful nightclub with `/pnc nightclub list`
 
