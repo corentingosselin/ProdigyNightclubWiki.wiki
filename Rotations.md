@@ -43,33 +43,33 @@ rotationName:
 
 Let's explain each section:
 
-* Speed
+### Speed
 
-The speed is `tick`  
-`-1` means the speed is really fast, maybe too fast for most of case.  
-You need an important amount of targets if you want to use this speed  
+> The speed is `tick`  
+> `-1` means the speed is really fast, maybe too fast for most of case.  
+> You need an important amount of targets if you want to use this speed  
 
-* Targets
+### Targets
 
 Targets have 3 different types
 
 1. yaw;pitch `example 0;50`
-> The laser will target at yaw 0 and pitch 50
+ The laser will target at yaw 0 and pitch 50
 2. x;y;z `example 100;55;-10`
-> The laser will target in the direction of this location
+ The laser will target in the direction of this location
 3. minYaw;maxYaw;minPitch;maxPitch `example -60;60;-10;100`
-> The laser will target a random direction between yaw -60 60 and pitch -10 100
+ The laser will target a random direction between yaw -60 60 and pitch -10 100
 
-* Repeat
+### Repeat
 
 `amount` is the number of repetition, when it reaches the amount, the rotation will stop  
 
 Repeat have 2 different modes
 
-1. LOOP
+LOOP
 > When it reaches the latest target point  
 > the laser will start again to the first point
-2. REVERSE
+REVERSE
 > When it reaches the latest target point  
 > the projector will target the points going down and vice versa when reaching the end
 
