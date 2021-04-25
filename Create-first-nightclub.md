@@ -7,7 +7,7 @@ That's it ! you are ready to go
 
 You can now start to place some projectors
 
-Or you can admire your beautiful nightclub with ‘‘‘pnc nightclub list‘‘‘
+Or you can admire your beautiful nightclub with ‘pnc nightclub list‘
 
 After the creation, a new directory with configurations is generated you can check ‘‘‘Prodigynightclub/nightclubs‘‘‘
 
