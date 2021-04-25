@@ -24,7 +24,7 @@ So you can rotate projectors like this: `/pnc projector rotation upAndDown group
 
 # Commands
 
-###Don't want to configure boring file ?  
+### Don't want to configure boring file ?  
 
 You can use commands:  
 * `/pnc group create [name] [ids]`  
