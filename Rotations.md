@@ -83,15 +83,15 @@ All rotation commands:
 ### Rotate projector in a specific direction  
 
 This command is only valid if you are inside the nightclub:
-* `/pnc projector rotate [projectorId/group/projectorIds]
+* `/pnc projector rotate [projectorId/group/projectorIds]`
 
 If you are not inside or you want to execute this command via console:
-* `/pnc projector rotate [nightclubName] [projectorId/group/projectorIds]
+* `/pnc projector rotate [nightclubName] [projectorId/group/projectorIds]`
 
 > You can apply that principle for each commands that require a nightclub
 
-You need help for `[projectorId/group/projectorIds]` params ?
-Here is some examples: 
+You need help for `[projectorId/group/projectorIds]` params ?  
+Here is some examples:  
     * `/pnc projector rotate nightclubName 0`
     * `/pnc projector rotate nightclubName groupname`
     * `/pnc projector rotate nightclubName 0,1,2`
