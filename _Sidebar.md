@@ -7,4 +7,4 @@
   * [Scenarios](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Scenarios)
   * [Useful commands](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Useful-Commands)
   * [Permissions](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Permissions)
-  * [Frequently Asked Questions](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Roadmap)
+  * [Frequently Asked Questions](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Frequently-Asked-Questions)
