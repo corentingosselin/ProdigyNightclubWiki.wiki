@@ -7,7 +7,8 @@ You first need to join the projector setup mode
 Then you can place projector by clicking on the chat message
 Or use `/pnc projector place`
 
-You can move where you want the projector to go and then left click air to release the projector
+You can move where you want the projector to go  
+then left click air to release the projector. 
 Done, you did it !
 
 # Modify the projector
