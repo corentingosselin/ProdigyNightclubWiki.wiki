@@ -1,4 +1,4 @@
-`projectors:
+```projectors:
   '0':
     location:
       ==: org.bukkit.Location
@@ -21,7 +21,7 @@
       yaw: 355.94824
     default-distance: 30.0
     default-laserType: GUARDIAN
-`
+```
 
 This is `projector.yml` inside each nightclub folder created
 
