@@ -1,5 +1,5 @@
 The process is incredibly easy !
--  ‘‘‘/pnc setup create [nightclubName]‘‘‘
+-  ‘/pnc setup create [nightclubName]‘
 - select 2 points with the blaze rod to create the nightclub area
 - then ‘‘‘/pnc setup finish‘‘‘
 
