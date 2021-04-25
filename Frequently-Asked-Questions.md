@@ -20,7 +20,7 @@ I hope you will find what you are looking for :)
 
 # Technical issues
 
-### The plugin is not starting
+### The plugin is not starting  
 > Did you install [ProtocolLib](https://www.spigotmc.org/resources/protocollib.1997/) as a dependency ?
 > Please verify the logs
 
@@ -29,6 +29,6 @@ I hope you will find what you are looking for :)
 > This is bug with mojang or spigot ( I don't really know)  
 > After a moment, a restart lasers no longer display in a world  
 > You can find a report ticket I created [here](https://hub.spigotmc.org/jira/browse/SPIGOT-5712) 
-> The only solution found, is to use paperspigot [here](https://papermc.io/downloads)
+> The only solution found, is to use paperspigot [here](https://papermc.io/downloads)  
 > If you want to help me, please up vote this issue on spigot
 
