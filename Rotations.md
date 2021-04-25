@@ -93,11 +93,12 @@ If you are not inside or you want to execute this command via console:
 
 > You can apply that principle for each commands that require a nightclub
 
-You need help for `[projectorId/group/projectorIds]` params ?  
+#### You need help for `[projectorId/group/projectorIds]` params ?  
+
 Here is some examples:  
-    * `/pnc projector rotate nightclubName 0`
-    * `/pnc projector rotate nightclubName groupname`
-    * `/pnc projector rotate nightclubName 0,1,2`
+    - `/pnc projector rotate nightclubName 0`  
+    - `/pnc projector rotate nightclubName groupname`  
+    - `/pnc projector rotate nightclubName 0,1,2`  
 
 ### Start projector
 
