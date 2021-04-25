@@ -15,12 +15,12 @@ groupB:
 
 # Informations
 
-Groups are useful to rotate/select multiple projectors with a simple name  
+- Groups are useful to rotate/select multiple projectors with a simple name  
 So you can rotate projectors like this: `/pnc projector rotation upAndDown groupA`  
 
-Projector id must be present inside the nightclub  
+- Projector id must be present inside the nightclub  
 
-Please avoid using same id in different groups
+- Please avoid using same id in different groups
 
 # Commands
 
