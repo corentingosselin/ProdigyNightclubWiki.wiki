@@ -53,11 +53,11 @@ Let's explain each section:
 
 Targets have 3 different types
 
-1. yaw;pitch `example 0;50`
+1. yaw;pitch `example 0;50`  
  The laser will target at yaw 0 and pitch 50
-2. x;y;z `example 100;55;-10`
+2. x;y;z `example 100;55;-10`  
  The laser will target in the direction of this location
-3. minYaw;maxYaw;minPitch;maxPitch `example -60;60;-10;100`
+3. minYaw;maxYaw;minPitch;maxPitch `example -60;60;-10;100`  
  The laser will target a random direction between yaw -60 60 and pitch -10 100
 
 ### Repeat
