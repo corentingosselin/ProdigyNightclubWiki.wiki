@@ -24,16 +24,16 @@ So you can rotate projectors like this: `/pnc projector rotation upAndDown group
 
 # Commands
 
-- Don't want to configure boring file ?  
+###Don't want to configure boring file ?  
 
 You can use commands:  
 * `/pnc group create [name] [ids]`  
 example: `pnc group create test 0,1,2`
 
 
-- You can show the current group you just created:
+### You can show the current group you just created:
 `/pnc group list`
 
-- You don't like the group ? No problem remove it:
+### You don't like the group ? No problem remove it:
 `/pnc group remove [name]`
 
