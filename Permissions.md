@@ -25,5 +25,5 @@
 `pnc.list`  
 > /pnc nightclub list  
 
-`pnc.reload``  
+`pnc.reload`  
 > /pnc reload
