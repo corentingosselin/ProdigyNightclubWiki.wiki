@@ -1,6 +1,6 @@
   * [Home](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki)
   * [Create your first nightclub](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Create-your-first-nightclub)
-  * [Projector](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage)
+  * [Projector](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Projectors)
     * [Configuration](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
     * [Groups](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Init-mode)
     * [Rotations](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
