@@ -1,4 +1,3 @@
-#  ProdigyNightclub wiki
 ![](https://proxy.spigotmc.org/3425bd7e9b4f3bec088b93b90fa4a25883302967?url=https%3A%2F%2Fi.imgur.com%2FNDDqFwC.jpg)
 
 # Informations
