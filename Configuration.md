@@ -57,7 +57,7 @@ You can change this direction with yaw and pitch
       x: -36.64874124814787
       y: 75.13339545380627
       z: 518.0892830505735
-      pitch: -7.7999997 << HERE
-      yaw: 3.449585 << HERE
+      pitch: -7.7999997 <<<<<<<<<<<< HERE
+      yaw: 3.449585 <<<<<<<<<< HERE
 ```
 
