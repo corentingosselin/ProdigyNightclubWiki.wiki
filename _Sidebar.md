@@ -3,7 +3,7 @@
   * [Projector](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Projectors)
     * [Configuration](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Projector-Configuration)
     * [Groups](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Groups)
-    * [Rotations](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
+    * [Rotations](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Rotations)
   * [Scenarios](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Roadmap)
   * [Permissions](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Roadmap)
   * [Frequently Asked Questions](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Roadmap)
