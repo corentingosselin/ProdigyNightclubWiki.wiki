@@ -1,4 +1,4 @@
-> # Create new projector
+# Create new projector
 
 You first need to join the projector setup mode
 
