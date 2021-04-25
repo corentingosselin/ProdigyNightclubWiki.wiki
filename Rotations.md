@@ -70,10 +70,10 @@ Repeat have 2 different modes
 
 LOOP  
 > When it reaches the latest target point  
-> the laser will start again to the first point
+> the laser will start again to the first point  
 REVERSE  
 > When it reaches the latest target point  
-> the projector will target the points going down and vice versa when reaching the end
+> the projector will target the points going down and vice versa when reaching the end  
 
 # Commands
 
