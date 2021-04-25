@@ -1,9 +1,14 @@
 The process is incredibly easy !
--  /pnc setup create [nightclubName]
+-  ‘‘‘/pnc setup create [nightclubName]‘‘‘
 - select 2 points with the blaze rod to create the nightclub area
-- then /pnc setup finish
+- then ‘‘‘/pnc setup finish‘‘‘
 
 That's it ! you are ready to go
 
 You can now start to place some projectors
+
+Or you can admire your beautiful nightclub with ‘‘‘pnc nightclub list‘‘‘
+
+After the creation, a new directory with configurations is generated you can check ‘‘‘Prodigynightclub/nightclubs‘‘‘
+
 
