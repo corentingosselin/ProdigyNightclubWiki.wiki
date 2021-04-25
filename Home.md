@@ -11,3 +11,9 @@ ProdigyNightclub original can be found [here](https://www.spigotmc.org/resources
 - via www.spigot.com with private message
 -  discord: cocoraid#9332
 
+# You want to report an issue ?
+
+### Thank you 🙏 
+You can do this here:
+https://github.com/corentingosselin/ProdigyNightclubWiki/issues
+
