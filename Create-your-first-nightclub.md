@@ -7,11 +7,11 @@ That's it ! you are ready to go
 
 [You can now place some projectors](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Projectors)
 
+### Additional informations
+
 Or you can admire your beautiful nightclub with `/pnc nightclub list`
 
 After the creation, a new directory with configurations is generated you can check `Prodigynightclub/nightclubs`
-
-### Additional informations
 
 * You can create **multiple** nightclub inside the **same world**
 * You can also create **multiple** nightclub in **multiple worlds**
