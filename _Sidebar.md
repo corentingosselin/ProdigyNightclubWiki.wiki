@@ -5,6 +5,6 @@
     * [Groups](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Groups)
     * [Rotations](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Rotations)
   * [Scenarios](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Scenarios)
-  * [Useful commands](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Roadmap)
+  * [Useful commands](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Useful-Commands)
   * [Permissions](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Roadmap)
   * [Frequently Asked Questions](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Roadmap)
