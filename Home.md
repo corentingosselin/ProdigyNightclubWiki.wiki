@@ -6,7 +6,7 @@ ProdigyNightclub original can be found [here](https://www.spigotmc.org/resources
 
 # You have any question you could not find the answer ?  
 
-- Check the frequently asked questions first here
+- Check the frequently asked questions
 
 - via www.spigot.com with private message
 -  discord: cocoraid#9332
