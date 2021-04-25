@@ -4,5 +4,6 @@
     * [Configuration](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
     * [Groups](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Init-mode)
     * [Rotations](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
+  * [Scenarios](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Roadmap)
   * [Permissions](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Roadmap)
   * [Frequently Asked Questions](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Roadmap)
