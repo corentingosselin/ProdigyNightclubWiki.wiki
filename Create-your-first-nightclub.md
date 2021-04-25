@@ -11,4 +11,9 @@ Or you can admire your beautiful nightclub with `/pnc nightclub list`
 
 After the creation, a new directory with configurations is generated you can check `Prodigynightclub/nightclubs`
 
+### Additional informations
+
+* You can create multiple nightclub inside the same world
+* You can also create multiple nightclub in multiple worlds
+
 
