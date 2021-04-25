@@ -12,8 +12,8 @@ Done, you did it !
 
 # Modify the projector
 
-> Stay in setup mode and select the projector you want
-> Follow the instructions in the chat, and click what you want to modify
+Stay in setup mode and select the projector you want. 
+Follow the instructions in the chat, and click what you want to modify
 
 # Additional informations
 
