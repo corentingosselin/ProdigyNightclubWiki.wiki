@@ -54,22 +54,24 @@ Let's explain each section:
 Targets have 3 different types
 
 1. yaw;pitch `example 0;50`  
- The laser will target at yaw 0 and pitch 50
+ The laser will target at yaw 0 and pitch 50  
+
 2. x;y;z `example 100;55;-10`  
- The laser will target in the direction of this location
+ The laser will target in the direction of this location  
+
 3. minYaw;maxYaw;minPitch;maxPitch `example -60;60;-10;100`  
- The laser will target a random direction between yaw -60 60 and pitch -10 100
+ The laser will target a random direction between yaw -60 60 and pitch -10 100  
 
 ### Repeat
 
 `amount` is the number of repetition, when it reaches the amount, the rotation will stop  
 
-Repeat have 2 different modes
+Repeat have 2 different modes  
 
-LOOP
+LOOP  
 > When it reaches the latest target point  
 > the laser will start again to the first point
-REVERSE
+REVERSE  
 > When it reaches the latest target point  
 > the projector will target the points going down and vice versa when reaching the end
 
@@ -78,14 +80,14 @@ REVERSE
 Once you have created a rotation you can use `/pnc reload`  
 to load your new rotation and use it  
 
-All rotation commands:
+All rotation commands:  
 
 ### Rotate projector in a specific direction  
 
-This command is only valid if you are inside the nightclub:
+This command is only valid if you are inside the nightclub:  
 * `/pnc projector rotate [projectorId/group/projectorIds]`
 
-If you are not inside or you want to execute this command via console:
+If you are not inside or you want to execute this command via console:  
 * `/pnc projector rotate [nightclubName] [projectorId/group/projectorIds]`
 
 > You can apply that principle for each commands that require a nightclub
