@@ -10,3 +10,7 @@ This is a list of commands that could help you
 `/pnc nightclub list`
 > This command shows you all nightclub created 
 
+### Delete nightclub
+
+`/pnc nightclub delete [nightclubName]`
+> Critical command to delete everything of the nightclub
