@@ -4,6 +4,19 @@
 
 ProdigyNightclub original can be found [here](https://www.spigotmc.org/resources/prodigynightclub.58234/ "here")
 
+# Navigation
+
+  * [Home](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki)
+  * [Create your first nightclub](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Create-your-first-nightclub)
+  * [Projector](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Projectors)
+    * [Configuration](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Projector-Configuration)
+    * [Groups](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Groups)
+    * [Rotations](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Rotations)
+  * [Scenarios](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Scenarios)
+  * [Useful commands](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Useful-Commands)
+  * [Permissions](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Permissions)
+  * [Frequently Asked Questions](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Frequently-Asked-Questions)
+
 # You have any question you could not find the answer ?  
 
 - Check the frequently asked questions
