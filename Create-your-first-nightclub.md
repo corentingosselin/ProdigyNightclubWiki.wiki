@@ -5,7 +5,8 @@ The process is incredibly easy !
 
 That's it ! you are ready to go
 
-**Next** [You can now place some projectors](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Projectors)
+**Next**   
+[You can now place some projectors](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Projectors)
 
 ### Additional informations
 
