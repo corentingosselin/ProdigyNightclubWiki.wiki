@@ -23,3 +23,16 @@ The `/pnc projector showinfo` can be useful if you need to know the projector id
 # End the setup mode
 
 Simply use `/pnc projector setup quit`
+
+# Next step
+
+
+* [Projector](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Projectors)
+    You can configure the projectors
+    * [Configuration](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Projector-Configuration)
+    Create groups
+    * [Groups](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Groups)
+    Create rotation in `rotation.yml`
+    * [Rotations](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Rotations)
+    Create rotation in game
+    * [Record rotation](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Rotations)
