@@ -27,8 +27,9 @@ I hope you will find what you are looking for :)
 
 ### I can only see bubbles, not guardian laser ?
 > This is bug with mojang or spigot ( I don't really know)  
-> After a moment, a restart lasers no longer display in a world  
-> You can find a report ticket I created [here](https://hub.spigotmc.org/jira/browse/SPIGOT-5712).   
-> The only solution found, is to use paperspigot [here](https://papermc.io/downloads)  
-> If you want to help me, please up vote this issue on spigot
+> After a moment the world can no longer handle guardian laser
+> The plugin is now fixing automatically this issue
+
+### I can't see the guardian or enderdragon laser correctly 
+> If you have optifine installed, this could be the cause
 
