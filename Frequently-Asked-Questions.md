@@ -2,7 +2,7 @@ I hope you will find what you are looking for :)
 
 # Important questions
 
-### Is the plugin make my server lags ?
+### Is the plugin makes my server lags ?
 > The plugin is hard developed to keep your server safe  
 > Clients could lag if you spawn too many effects
 
