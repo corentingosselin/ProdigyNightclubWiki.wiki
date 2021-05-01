@@ -12,6 +12,7 @@ ProdigyNightclub original can be found [here](https://www.spigotmc.org/resources
     * [Configuration](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Projector-Configuration)
     * [Groups](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Groups)
     * [Rotations](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Rotations)
+  * [Record rotation](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Record-rotation)
   * [Scenarios](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Scenarios)
   * [Useful commands](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Useful-Commands)
   * [Permissions](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Permissions)
