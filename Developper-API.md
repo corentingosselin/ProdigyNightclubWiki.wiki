@@ -1,5 +1,7 @@
 There is no maven right now, it's coming !
 
+# Use case example
+
 You can use the api like example below:
 
 ```
