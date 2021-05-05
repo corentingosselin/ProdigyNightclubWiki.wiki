@@ -51,7 +51,7 @@ Display owned tickets inside a menu of player: `/pnc tickets player <offline/onl
 
 All events create can be found inside `events.yml`
 
-````
+```
 myevent:
   nightclub: pnc
   displayName: §6MyEvent
