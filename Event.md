@@ -38,8 +38,11 @@ This way, player can sell their own tickets, only 1 ticket if multi purchase is 
 # Other useful commands
 
 Remove 1 ticket to player: `/pnc ticket remove <event> <offline/online playerName>`
+
 Remove all tickets to player: `/pnc ticket clear <event> <offline/online playerName>`
+
 Give 1 ticket to player: `/pnc ticket give <event> <offline/online playerName>`
+
 Display ticket amount of player: `/pnc ticket info <event> <offline/online playerName>`
 
 Display owned tickets inside a menu of player: `/pnc tickets player <offline/online playerName>`
