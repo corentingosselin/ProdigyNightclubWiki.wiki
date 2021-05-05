@@ -4,8 +4,9 @@ Thanks to event feature, you can schedule your own events inside a nightclub !
 
 # Let's create your first event
 
-`pnc event create <nightclub> <eventName> <displayNameEvent> <startDate:dd/MM/yyyy> <startTime:HH:mm:ss> <endDate:dd/MM/yyyy> <endTime:HH:mm:ss> <ticketPrice> <ticketAmount; -1 = unlimited>`
-example:
+`/pnc event create <nightclub> <eventName> <displayNameEvent> <startDate:dd/MM/yyyy> <startTime:HH:mm:ss> <endDate:dd/MM/yyyy> <endTime:HH:mm:ss> <ticketPrice> <ticketAmount; -1 = unlimited>` 
+
+example:  
 `pnc event create mynightclub test &6Test 05/05/2021 20:00:00 05/05/2021 21:00:00 1000 100`
 
 If you no longer like your event you can use: `/pnc event cancel <eventName>`
