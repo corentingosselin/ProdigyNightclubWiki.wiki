@@ -5,10 +5,8 @@ This section is dedicated for users.
 `/ticket purchase`
 
 > This command opens a menu to allow user to purchase tickets. 
-
-> This menu show a list of available events. 
-
-> The selected event open another with official tickets or/and unofficial tickets. 
+ This menu show a list of available events. 
+ The selected event open another with official tickets or/and unofficial tickets. 
 
 # Want to sell a ticket ?
 
