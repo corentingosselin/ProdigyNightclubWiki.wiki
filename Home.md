@@ -18,6 +18,7 @@ ProdigyNightclub original can be found [here](https://www.spigotmc.org/resources
     * [Ticket](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Ticket)
   * [Useful commands](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Useful-Commands)
   * [Permissions](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Permissions)
+  * [Language](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Language)
   * [Frequently Asked Questions](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Frequently-Asked-Questions)
 
 # You have any question you could not find the answer ?  
