@@ -13,8 +13,7 @@ This section is dedicated for users.
 `/ticket sell <eventName> <price> <duration of sale on minute>`. 
 
 > Sell 1 or all your tickets (if multiple purchase allowed `/pnc ticket multiplepurchase <eventName> <allow>`). 
-
-> This command works only if you enable the dealing mode with `/pnc ticket dealing <eventName> <allow>`. 
+  This command works only if you enable the dealing mode with `/pnc ticket dealing <eventName> <allow>`. 
 
 # Want to buy a ticket from dealer ?  
 
