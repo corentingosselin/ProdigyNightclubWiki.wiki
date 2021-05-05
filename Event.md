@@ -11,7 +11,7 @@ example:
 
 If you no longer like your event you can use: `/pnc event cancel <eventName>`
 
-Want to change the event displayname ?
+Want to change the event displayname ?   
 `/pnc event setdisplayname <event> <newName>``
 
 # Now let's manage our ticket office
@@ -26,13 +26,13 @@ You can close the ticket office, so player can't buy ticket: `/pnc ticket close 
 
 Same for opening, with notify param: `/pnc ticket close <event> <notify(true/false)>`
 You can just use: `/pnc ticket close <event>`
-Notify is set to false by default, it broadcast a message to notify players
+Notify is set to false by default, it broadcast a message to notify players. 
 
-You can enable multiple purchase with: `/pnc ticket multiplepurchase <event> <allowed>
-This way, player can buy multiple tickets, this command also enable the dealing mode
+You can enable multiple purchase with: `/pnc ticket multiplepurchase <event> <allowed>`
+This way, player can buy multiple tickets, this command also enable the dealing mode. 
 
-You can enable dealing mode with: `/pnc ticket dealing <event>``
-This way, player can sell their own tickets, only 1 ticket if multi purchase is disabled
+You can enable dealing mode with: `/pnc ticket dealing <event>`
+This way, player can sell their own tickets, only 1 ticket if multi purchase is disabled. 
 
 
 # Other useful commands
