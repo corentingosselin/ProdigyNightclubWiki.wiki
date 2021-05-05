@@ -28,3 +28,9 @@ This section is dedicated for users.
 > This opens a menu with all of your tickets
 
 
+# Need to change the ticket command ?
+
+Check `config.yml` and section `ticket_command` 
+
+
+
