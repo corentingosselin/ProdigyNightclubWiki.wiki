@@ -47,3 +47,22 @@ Display ticket amount of player: `/pnc ticket info <event> <offline/online playe
 
 Display owned tickets inside a menu of player: `/pnc tickets player <offline/online playerName>`
 
+# Configuration
+
+All events create can be found inside `events.yml`
+
+````
+myevent:
+  nightclub: pnc
+  displayName: §6MyEvent
+  startDate: 2021-05-05T20:00
+  endDate: 2021-05-05T21:00
+  ticketOffice:
+    opened: true
+    multiplePurchaseAllowed: false
+    dealingAllowed: false
+    ticketPrice: 1000
+    ticketAmount: 100
+    ticketSold:
+    - 8b38bba6-0f1e-4e2b-ab0e-15911c851261
+```
