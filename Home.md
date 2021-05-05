@@ -4,6 +4,8 @@
 
 ProdigyNightclub original can be found [here](https://www.spigotmc.org/resources/prodigynightclub.58234/ "here")
 
+Want to see ProdigyNightclub stats ? https://bstats.org/plugin/bukkit/ProdigyNightClub/2841
+
 # Navigation
 
   * [Home](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki)
