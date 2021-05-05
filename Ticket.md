@@ -21,6 +21,7 @@ This section is dedicated for users.
 # Want to buy a ticket from dealer ?  
 
 `/ticket purchase`
+
 `/ticket purchase <eventName> <offline/online player>`
 
 # Want to see your tickets ?
