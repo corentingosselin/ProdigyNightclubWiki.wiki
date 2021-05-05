@@ -21,7 +21,7 @@ This section is dedicated for users.
 
 `/ticket purchase`
 
-`/ticket purchase <eventName> <offline/online player>`
+`/ticket buy <eventName> <offline/online player>`
 
 # Want to see your tickets ?
 
