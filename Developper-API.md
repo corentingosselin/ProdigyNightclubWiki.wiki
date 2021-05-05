@@ -14,6 +14,7 @@ import org.bukkit.command.CommandSender;
 import org.bukkit.entity.Player;
 import org.bukkit.event.Listener;
 import org.bukkit.plugin.java.JavaPlugin;
+import org.bukkit.util.Vector;
 
 public class Test extends JavaPlugin implements Listener {
 
@@ -32,12 +33,18 @@ public class Test extends JavaPlugin implements Listener {
     public boolean onCommand(CommandSender sender, Command cmd, String label, String[] args) {
         if (sender instanceof Player) {
             Player player = (Player) sender;
-            api.getProjectorAPI().ect...
+            String nightclub = api.getNightclubAPI().getNightclubs()[0];
+            Vector dir = player.getLocation().getDirection();
+            // turn projector on
+            api.getProjectorAPI().turn(nightclub,0,true);
+            // then instant target
+            api.getProjectorAPI().instantTarget(nightclub,0, dir.getX(),dir.getY(),dir.getZ());
             player.sendMessage("done");
         }
         return true;
     }
 }
+
 ``` 
 
 # Nightclub API
