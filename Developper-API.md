@@ -39,3 +39,51 @@ public class Test extends JavaPlugin implements Listener {
     }
 }
 ``` 
+
+# Nightclub API
+
+```
+package fr.prodigynightclub.api;
+
+public interface NightclubAPI {
+
+    String[] getNightclubs();
+}
+```
+
+# ProjectorAPI
+
+```
+package fr.prodigynightclub.api;
+
+import fr.cocoraid.prodigynightclub.nightclub.projector.Projector;
+
+public interface ProjectorAPI {
+
+    enum LaserType {
+        GUARDIAN,
+        DRAGON,
+        PARTICLE
+    }
+
+    void turn(String nightclub, int projectorID, boolean on);
+    void toggle(String nightclub, int projectorID);
+
+    void instantTarget(String nightclub, int projectorID, double xRotation, double yRotation, double zRotation);
+    void target(String nightclub, int projectorID, double xRotation, double yRotation, double zRotation, int time, Projector.ProjectorReachTargetCallBack callback);
+
+    void instantTarget(String nightclub, String projectorGroup, double xRotation, double yRotation, double zRotation);
+    void target(String nightclub, String projectorGroup, double xRotation, double yRotation, double zRotation, int time, Projector.ProjectorReachTargetCallBack callback);
+
+    void instantTarget(String nightclub, int[] projectors, double xRotation, double yRotation, double zRotation);
+    void target(String nightclub, int[] projectors, double xRotation, double yRotation, double zRotation, int time, Projector.ProjectorReachTargetCallBack callback);
+
+    void setDistance(String nightclub, int projectorID, int distance);
+
+    void setLaserType(String nightclub, int projectorID, LaserType laserType);
+
+    int[] getProjectors(String nightclub);
+
+    double[] getProjectorLocation(String nightclub, int projectorID);
+}
+```
