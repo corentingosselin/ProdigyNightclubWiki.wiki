@@ -2,6 +2,8 @@ This section is dedicated for users.
 
 # Purchase your first ticket
 
+![](https://i.imgur.com/wzVeeJk.png)
+
 `/ticket purchase`
 
 > This command opens a menu to allow user to purchase tickets.  
@@ -22,6 +24,8 @@ This section is dedicated for users.
 `/ticket purchase <eventName> <offline/online player>`
 
 # Want to see your tickets ?
+
+![](https://i.imgur.com/LGTKrPF.png)
 
 `/ticket view` 
 
