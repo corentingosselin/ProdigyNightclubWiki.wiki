@@ -2,22 +2,24 @@
 
 Any command related to ticket for user: 
 
-`pnc ticket help`
-> pnc.ticket.help
+`pnc.ticket.help`
+> /pnc ticket help
 
-`pnc ticket purchase`
-> pnc.ticket.purchase
+`pnc.ticket.purchase`
+> /pnc ticket purchase
 
-`pnc ticket buy`
-> pnc.ticket.buy
+`pnc.ticket.buy`
+> /pnc ticket buy
 
-`pnc ticket view`
-> pnc.ticket.view
+`pnc.ticket.view`
+> /pnc ticket view
 
 
 # Event permission
 
 `pnc.event`
+
+> All command related to group
 
 
 # Setup permission
@@ -36,19 +38,19 @@ Any command related to ticket for user:
 
 `pnc.group`  
 
-#### All command related to group
+> All command related to group
 
 # Scenario permission
 
 `pnc.scenario`  
 
-#### All command related to scenario
+> All command related to scenario
 
 # Nightclub permissions
 
-`pnc nightclub list`
-> pnc.list
+`pnc.list`
+> /pnc nightclub list
 
-`pnc reload`
-> pnc.reload
+`pnc.reload`
+> /pnc reload
 
