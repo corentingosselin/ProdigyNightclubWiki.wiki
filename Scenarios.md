@@ -4,31 +4,39 @@ This is a scenario example automatically generated `example_scenario.json`
 
 ```
 {
-  "end": 20,
+  "end": 160,
   "frames": [
     {
       "time": 0,
-      "rotations": [
+      "projectorActions": [
         {
-          "name": "upAndDown",
-          "projectors": "1,2,3,4"
-        },
-        {
-          "name": "upAndDown",
-          "group": "test"
+          "projectors":"front",
+          "distance":10,
+          "laserType":"GUARDIAN",
+          "rotation": {
+            "name":"upAndDown"
+          }
         }
       ]
     },
+
+
     {
-      "time": 10,
-      "rotations": [
+      "time": 100,
+      "projectorActions": [
         {
-          "name": "leftAndRight",
-          "projectors": "0,5,7,9"
+          "projectors":"right",
+          "rotation": {
+            "name":"test"
+          }
         },
-        {
-          "name": "leftAndRight",
-          "group": "test2"
+          {
+          "projectors":"front",
+          "distance":10,
+          "laserType":"DRAGON",
+          "rotation": {
+            "name":"upAndDown"
+          }
         }
       ]
     }
@@ -39,13 +47,14 @@ This is a scenario example automatically generated `example_scenario.json`
 You can create unlimited scenario inside `prodigynightclub/nightclubs/your_nightclub/scenario`  
 A scenario is a simple file able to start animations by a timeline.  
 So you can ***schedule*** a concert in advance without executing any command !  
-Right now you can only apply projector rotations, but in future updates you will get many more  
+Right now you can only apply projector actions, but in future updates you will get many more  
 
 In this example scenario:  
 * We have 2 frames  
-* The first frame start at 0 tick and start 2 rotations  
-* The second frame start at 10 ticks and start 2 rotations  
-* The scenario duration is 1 second (20 ticks)  
+* The first frame starts at 0 tick and starts 100 rotation
+* The second frame starts at 10 ticks and starts 1 rotation
+* The scenario duration is 160 ticks (8 seconds), so after that everything is cleared 
+* Your end duration must be higher than your maximum time frame, so in this example don't set end before 100 ticks or the scenario will stop and will not reach this frame.  
 
 # Commands
 
