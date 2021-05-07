@@ -18,7 +18,8 @@ Follow the instructions in the chat, and click what you want to modify
 
 # Additional informations
 
-The `/pnc projector showinfo` can be useful if you need to know the projector id for later
+The `/pnc projector showinfo` can be useful if you need to know the projector id for later. 
+You can't move the projector outside the nightclub area you created before
 
 # End the setup mode
 
