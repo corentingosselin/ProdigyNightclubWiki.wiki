@@ -51,8 +51,8 @@ Right now you can only apply projector actions, but in future updates you will g
 
 In this example scenario:  
 * We have 2 frames  
-* The first frame starts at 0 tick and starts 100 rotation
-* The second frame starts at 10 ticks and starts 1 rotation
+* The first frame starts at 0 tick and starts 1 rotation
+* The second frame starts at 100 ticks and starts 2 rotations
 * The scenario duration is 160 ticks (8 seconds), so after that everything is cleared 
 * Your end duration must be higher than your maximum time frame, so in this example don't set end before 100 ticks or the scenario will stop and will not reach this frame.  
 
