@@ -65,6 +65,10 @@ package fr.prodigynightclub.api;
 
 import fr.cocoraid.prodigynightclub.nightclub.projector.Projector;
 
+import javax.annotation.Nullable;
+import java.util.List;
+import java.util.Set;
+
 public interface ProjectorAPI {
 
     enum LaserType {
@@ -77,20 +81,32 @@ public interface ProjectorAPI {
     void toggle(String nightclub, int projectorID);
 
     void instantTarget(String nightclub, int projectorID, double xRotation, double yRotation, double zRotation);
-    void target(String nightclub, int projectorID, double xRotation, double yRotation, double zRotation, int time, Projector.ProjectorReachTargetCallBack callback);
+    void target(String nightclub, int projectorID, double xRotation, double yRotation, double zRotation, int time, @Nullable Projector.ProjectorReachTargetCallBack callback);
 
     void instantTarget(String nightclub, String projectorGroup, double xRotation, double yRotation, double zRotation);
-    void target(String nightclub, String projectorGroup, double xRotation, double yRotation, double zRotation, int time, Projector.ProjectorReachTargetCallBack callback);
+    void target(String nightclub, String projectorGroup, double xRotation, double yRotation, double zRotation, int time, @Nullable Projector.ProjectorReachTargetCallBack callback);
 
     void instantTarget(String nightclub, int[] projectors, double xRotation, double yRotation, double zRotation);
-    void target(String nightclub, int[] projectors, double xRotation, double yRotation, double zRotation, int time, Projector.ProjectorReachTargetCallBack callback);
+    void target(String nightclub, int[] projectors, double xRotation, double yRotation, double zRotation, int time,  @Nullable Projector.ProjectorReachTargetCallBack callback);
 
     void setDistance(String nightclub, int projectorID, int distance);
 
     void setLaserType(String nightclub, int projectorID, LaserType laserType);
 
+
+    void startRotation(String nightclub, String rotation, int projectorID);
+    void startRotation(String nightclub, String rotation, String projectorGroup);
+    void startRotation(String nightclub, String rotation, int[] projectors);
+
+    void stopRotation(String nightclub, int[] projectors);
+    void stopRotation(String nightclub, int projectorID);
+    void stopRotation(String nightclub, String projectorGroup);
+
+
+    Set<String> getRotations(String nightclub);
     int[] getProjectors(String nightclub);
 
     double[] getProjectorLocation(String nightclub, int projectorID);
 }
+
 ```
