@@ -3,6 +3,9 @@ The process is incredibly easy !
 - select 2 points with the blaze rod to create the nightclub area
 - then `/pnc setup finish`
 
+Tips ! use `/pnc nightclub visualize` to see the area with particles
+Use the command again to disable the visualizer
+
 That's it ! you are ready to go
 
 **Next**   
