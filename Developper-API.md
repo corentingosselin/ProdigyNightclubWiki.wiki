@@ -52,9 +52,13 @@ public class Test extends JavaPlugin implements Listener {
 ```
 package fr.prodigynightclub.api;
 
+import java.util.List;
+
 public interface NightclubAPI {
 
     String[] getNightclubs();
+    List<String> getNightclubList();
+
 }
 ```
 
@@ -109,4 +113,23 @@ public interface ProjectorAPI {
     double[] getProjectorLocation(String nightclub, int projectorID);
 }
 
+```
+
+
+# TicketAPI
+
+```
+package fr.prodigynightclub.api;
+
+import fr.cocoraid.prodigynightclub.manager.api.exceptions.EventNotFoundException;
+
+import java.util.UUID;
+
+public interface TicketAPI {
+
+    void giveTicket(String event, UUID uuid) throws EventNotFoundException;
+    boolean purchaseTicket(String event, UUID uuid) throws EventNotFoundException;
+    void removeTicket(String event, UUID uuid, boolean refund) throws EventNotFoundException;
+
+}
 ```
