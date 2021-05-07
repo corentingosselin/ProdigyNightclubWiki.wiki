@@ -35,8 +35,6 @@ public class Test extends JavaPlugin implements Listener {
             Player player = (Player) sender;
             String nightclub = api.getNightclubAPI().getNightclubs()[0];
             Vector dir = player.getLocation().getDirection();
-            // turn projector on
-            api.getProjectorAPI().turn(nightclub,0,true);
             // then instant target
             api.getProjectorAPI().instantTarget(nightclub,0, dir.getX(),dir.getY(),dir.getZ());
             player.sendMessage("done");
