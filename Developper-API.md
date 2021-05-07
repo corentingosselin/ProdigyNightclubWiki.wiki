@@ -119,15 +119,13 @@ public interface ProjectorAPI {
 ```
 package fr.prodigynightclub.api;
 
-import fr.cocoraid.prodigynightclub.manager.api.exceptions.EventNotFoundException;
-
 import java.util.UUID;
 
 public interface TicketAPI {
 
-    void giveTicket(String event, UUID uuid) throws EventNotFoundException;
-    boolean purchaseTicket(String event, UUID uuid) throws EventNotFoundException;
-    void removeTicket(String event, UUID uuid, boolean refund) throws EventNotFoundException;
+    void giveTicket(String event, UUID uuid);
+    boolean purchaseTicket(String event, UUID uuid);
+    void removeTicket(String event, UUID uuid, boolean refund);
 
 }
 ```
