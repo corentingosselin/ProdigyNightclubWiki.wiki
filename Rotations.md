@@ -16,7 +16,7 @@ upAndDown:
 waves:
   path:
     speed: 2
-    points:
+    targets:
       - "-60;0"
       - "60;0"
     mode: LOOP
