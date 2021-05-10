@@ -7,6 +7,11 @@ Go inside a nightclub,
 go where you need a new staff member and use: `/pnc staff create <staffType>`.   
 example: `/pnc staff create barman`
 
+
+# Available staff types
+
+* [Barman](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki)
+
 # Some commands
 
 Permissions for commands are: `pnc.setup` 
@@ -34,7 +39,3 @@ Update the member displayname.
 
 Remove the member displayname. 
  * `/pnc staff remove displayname <nightclub> <staffType> <staffId>`
-
-# Available staff types
-
-* [Barman](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki)
