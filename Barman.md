@@ -1,5 +1,7 @@
 The barman !  
 
+![](https://media4.giphy.com/media/ZfHuheuIqBRKx2ugT5/giphy.gif?cid=790b76118254b4130c312d0dccd83fe5657671aa80cb09fb&rid=giphy.gif&ct=g)
+
 # Getting start
 
 Place your first barman where you want with: `/pnc staff create barman`.  
@@ -32,37 +34,43 @@ barman:
 
 
 You **don't** need to **change** most field of this configuration  
-You can use `/pnc staff barman set <field> <nightclub> <barmanID>` to update the field directly in game without plugin reloading
+You can use `/pnc staff barman set <field> <nightclub> <barmanID>`.  
+to update the field directly in game without plugin reloading.  
 
-However yes custom skin need you to config
-You can find the texture and signature in website like [mineskin](https://mineskin.org/)
+However yes custom skin need you to config.  
+You can find the texture and signature in website like [mineskin](https://mineskin.org/).  
 Upload your skin and get the values.  
-Then reload with `/pnc reload`  
+Then reload with `/pnc reload`    
 
 # Field details
 
 * `drop interval` is useful if you don't want the barman to spam potion for each players. 
+
 * `max distance detection` make players detectable in a specific distance for the barman.  
+
 * `cooldown per player` each player will get a cooldown so the barman will not throw a cocktail for that player. 
+
 However this is not preventing players from picking cocktails. 
+
 * `max cocktail inventory` the barman will not drop a cocktail if the player already have the cocktail amount you define. 
-However this is not preventing player to pickup cocktail dropped for another one
+
+However this is not preventing player to pickup cocktail dropped for another one. 
+
 * `despawn item` time before item to despawn.  
 
 #### And finally the `give mode` section
 
-You can use PLAYER or BAR
-
+You can use PLAYER or BAR. 
 
 ### PLAYER MODE
 
-This mode makes the barman drop the cocktail in direction of the player
+This mode makes the barman drop the cocktail in direction of the player. 
 
 ![](https://media4.giphy.com/media/n6WExMyoWc5OeFdTKv/giphy.gif?cid=790b761168db39584bd6bfb4a90723e7cb6de930f086a2bd&rid=giphy.gif&ct=g)
 
 ### BAR MODE
 
-This mode makes the barman just drop the cocktail 1 block front of his direction
+This mode makes the barman just drop the cocktail 1 block front of his direction. 
 
 ![](https://media4.giphy.com/media/ZfHuheuIqBRKx2ugT5/giphy.gif?cid=790b76118254b4130c312d0dccd83fe5657671aa80cb09fb&rid=giphy.gif&ct=g)
 
