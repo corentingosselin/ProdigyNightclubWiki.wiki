@@ -10,7 +10,7 @@ example: `/pnc staff create barman`
 
 # Available staff types
 
-* [Barman](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki)
+* [Barman](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Barman)
 
 # Some commands
 
