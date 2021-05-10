@@ -10,14 +10,29 @@ example: `/pnc staff create barman`
 
 Permissions for commands are: `pnc.setup` 
 
- * `/pnc staff setup` Enter in edition mode
+Enter in edition mode  
+ * `/pnc staff setup` 
+
+Create a new member. 
  * `/pnc staff create <nightclub> <staffType>`
- * `/pnc staff setup quit` Quit the edition mode
- * `/pnc staff remove <nightclub> <staffType> <staffId>` Remove staff member
- * `/pnc staff tp <staffType> <staffId>` Move a staff member where you are
- * `/pnc staff toggle <nightclub> <staffType> <staffId>` Toggle the feature of staff member
- * `/pnc staff set displayname <nightclub> <staffType> <staffId>` Update the member displayname
- * `/pnc staff remove displayname <nightclub> <staffType> <staffId>` Remove the member displayname
+
+Quit the edition mode. 
+ * `/pnc staff setup quit` 
+
+Remove staff member. 
+ * `/pnc staff remove <nightclub> <staffType> <staffId>`
+
+Move a staff member where you are. 
+ * `/pnc staff tp <staffType> <staffId>`
+
+Toggle the feature of staff member. 
+ * `/pnc staff toggle <nightclub> <staffType> <staffId>`
+
+Update the member displayname. 
+ * `/pnc staff set displayname <nightclub> <staffType> <staffId>`
+
+Remove the member displayname. 
+ * `/pnc staff remove displayname <nightclub> <staffType> <staffId>`
 
 # Available staff types
 
