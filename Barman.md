@@ -37,6 +37,8 @@ You **don't** need to **change** most field of this configuration
 You can use `/pnc staff barman set <field> <nightclub> <barmanID>`.  
 to update the field directly in game without plugin reloading.  
 
+# Custom skin
+
 However yes custom skin need you to config.  
 You can find the texture and signature in website like [mineskin](https://mineskin.org/).  
 Upload your skin and get the values.  
