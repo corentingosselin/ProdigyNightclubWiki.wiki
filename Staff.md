@@ -1,9 +1,9 @@
-Hey welcome to the staff section
-Here I will explain you how to place a new staff member
+Hey welcome to the staff section. 
+Here I will explain you how to place a new staff member  
 
 # Get started 
 
-Go inside a nightclub, go where you need a new staff member and use: `/pnc staff create <staffType>``
+Go inside a nightclub, go where you need a new staff member and use: `/pnc staff create <staffType>`
 example: `/pnc staff create barman`
 
 # Some commands
