@@ -4,7 +4,7 @@ This is a scenario example automatically generated `example_scenario.json`
 
 ```
 {
-  "end": 160,
+  "end": 200,
   "frames": [
     {
       "time": 0,
@@ -25,6 +25,7 @@ This is a scenario example automatically generated `example_scenario.json`
       "time": 100,
       "projectorActions": [
         {
+          "duration": 60,
           "projectors":"right",
           "rotation": {
             "name":"test"
@@ -56,15 +57,18 @@ In this example scenario:
 * The scenario duration is 160 ticks (8 seconds), so after that everything is cleared 
 * Your end duration must be higher than your maximum time frame, so in this example don't set end before 100 ticks or the scenario will stop and will not reach this frame.  
 
+As you notice, there is a duration field for frame 2 and rotation test. 
+This rotation expires in 3 seconds.
+
 # Commands
 
 ### Start a scenario
-`/pnc scenario start [scenarioName]`
+`/pnc scenario start <scenarioName>`
 
 ### Stop a scenario
 `/pnc scenario stop`
 
 If you are not inside a nightclub, or you want to execute this command via console,  
-Please use: `/pnc scenario [nightclubName] start [scenarioName]`
+Please use: `/pnc scenario [nightclubName] start <scenarioName>`
 
 
