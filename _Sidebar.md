@@ -4,6 +4,8 @@
     * [Configuration](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Projector-Configuration)
     * [Groups](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Groups)
     * [Rotations](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Rotations)
+  * [Staff](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Staff)
+    * [Barman](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Barman)
   * [Record rotation](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Record-rotation)
   * [Scenarios](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Scenarios)
   * [Event](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Event)
