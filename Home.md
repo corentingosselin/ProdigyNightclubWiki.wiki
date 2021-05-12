@@ -8,7 +8,7 @@ Want to see ProdigyNightclub stats ? [here](https://bstats.org/plugin/bukkit/Pro
 
 # Navigation
 
-    * [Home](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki)
+  * [Home](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki)
   * [Create your first nightclub](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Create-your-first-nightclub)
   * [Projector](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Projectors)
     * [Configuration](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Projector-Configuration)
