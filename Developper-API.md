@@ -2,27 +2,50 @@ There is no maven right now, it's coming !
 
 # Use case example
 
+You `plugin.yml`
+
+```
+name: Test
+version: 1.0-SNAPSHOT
+main: com.example.test
+depend: [ProdigyNightclub]
+```
+
+or:  
+
+```
+name: Test
+version: 1.0-SNAPSHOT
+main: com.example.test
+softdepend: [ProdigyNightclub]
+```
+
+
 You can use the api like example below:
 
 ```
 package fr.cocoraid.test;
 
-import fr.cocoraid.prodigynightclub.ProdigyNightclub;
+import fr.prodigynightclub.api.IProdigyNightclub;
 import fr.prodigynightclub.api.ProdigyNightclubAPI;
+import org.bukkit.Bukkit;
 import org.bukkit.command.Command;
 import org.bukkit.command.CommandSender;
 import org.bukkit.entity.Player;
 import org.bukkit.event.Listener;
+import org.bukkit.plugin.Plugin;
 import org.bukkit.plugin.java.JavaPlugin;
 import org.bukkit.util.Vector;
 
-public class Test extends JavaPlugin implements Listener {
+public class Test extends JavaPlugin implements Listener, IProdigyNightclub {
 
     private static Test instance;
     private ProdigyNightclubAPI api;
     @Override
     public void onEnable() {
-        this.api = ProdigyNightclub.getInstance().getProdigyNightclubAPI();
+        this.api = getProdigyNightclubAPI();
+        if(api == null) Bukkit.getConsoleSender().sendMessage("ProdigyNightclub not found...");
+
     }
 
     @Override
@@ -40,6 +63,13 @@ public class Test extends JavaPlugin implements Listener {
             player.sendMessage("done");
         }
         return true;
+    }
+
+    @Override
+    public ProdigyNightclubAPI getProdigyNightclubAPI() {
+        Plugin prodigyNightclub = Bukkit.getPluginManager().getPlugin("ProdigyNightclub");
+        if(prodigyNightclub == null) return null;
+        return ((IProdigyNightclub) prodigyNightclub).getProdigyNightclubAPI();
     }
 }
 
@@ -83,13 +113,13 @@ public interface ProjectorAPI {
     void toggle(String nightclub, int projectorID);
 
     void instantTarget(String nightclub, int projectorID, double xRotation, double yRotation, double zRotation);
-    void target(String nightclub, int projectorID, double xRotation, double yRotation, double zRotation, int time, @Nullable Projector.ProjectorReachTargetCallBack callback);
+    void target(String nightclub, int projectorID, double xRotation, double yRotation, double zRotation, int time, @Nullable ProjectorReachTargetCallBack callback);
 
     void instantTarget(String nightclub, String projectorGroup, double xRotation, double yRotation, double zRotation);
-    void target(String nightclub, String projectorGroup, double xRotation, double yRotation, double zRotation, int time, @Nullable Projector.ProjectorReachTargetCallBack callback);
+    void target(String nightclub, String projectorGroup, double xRotation, double yRotation, double zRotation, int time, @Nullable ProjectorReachTargetCallBack callback);
 
     void instantTarget(String nightclub, int[] projectors, double xRotation, double yRotation, double zRotation);
-    void target(String nightclub, int[] projectors, double xRotation, double yRotation, double zRotation, int time,  @Nullable Projector.ProjectorReachTargetCallBack callback);
+    void target(String nightclub, int[] projectors, double xRotation, double yRotation, double zRotation, int time,  @Nullable ProjectorReachTargetCallBack callback);
 
     void setDistance(String nightclub, int projectorID, int distance);
 
@@ -129,3 +159,4 @@ public interface TicketAPI {
 
 }
 ```
+
