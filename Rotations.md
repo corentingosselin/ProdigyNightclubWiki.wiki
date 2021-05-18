@@ -19,6 +19,8 @@ waves:
     targets:
       - "-60;0"
       - "60;0"
+  repeat:
+    amount: -1
     mode: LOOP
 
 ```
