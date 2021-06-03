@@ -1,3 +1,6 @@
+[![TUTO](https://i.imgur.com/8Sa52b8.png)](https://www.youtube.com/watch?v=qONRfaHZUeI&list=PLl3zjDy9EZXOlSGR6Jbqk0cp0QD3bJoHl&index=4&ab_channel=CocoRaid)
+
+
 This is an example of rotation file for a specific nightclub `rotation.yml`:
 
 ```
