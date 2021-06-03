@@ -1,5 +1,9 @@
 This part is dedicated for **complex** rotation **only**  
 
+[![TUTO](https://i.imgur.com/8Sa52b8.png)](https://www.youtube.com/watch?v=wi02ySDnO_4&list=PLl3zjDy9EZXOlSGR6Jbqk0cp0QD3bJoHl&index=4&ab_channel=CocoRaidCocoRaid)
+
+
+
 # What do you mean by complex ?
 
 A simple rotation is like up and down movement, you can do that directly inside `rotation.yml`
