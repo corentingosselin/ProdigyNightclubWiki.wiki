@@ -1,3 +1,6 @@
+[![TUTO](https://i.imgur.com/zhvz5Qr.png)](https://www.youtube.com/watch?v=r4A-fVBXUCQ)
+
+
 The process is incredibly easy !
 -  `/pnc setup create [nightclubName]`
 - select 2 points with the blaze rod to create the nightclub area
