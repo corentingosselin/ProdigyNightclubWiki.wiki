@@ -10,6 +10,7 @@ Want to see ProdigyNightclub stats ? [here](https://bstats.org/plugin/bukkit/Pro
 
   * [Home](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki)
   * [Create your first nightclub](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Create-your-first-nightclub)
+  * [Edit nightclub and elements](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Edit-mode)
   * [Projector](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Projectors)
     * [Configuration](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Projector-Configuration)
     * [Groups](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Groups)
