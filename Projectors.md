@@ -1,4 +1,9 @@
+
 # Create new projector
+
+Click here 
+[![TUTO](https://i.imgur.com/zhvz5Qr.png)](https://www.youtube.com/watch?v=6jKZnAwyCoY&list=PLl3zjDy9EZXOlSGR6Jbqk0cp0QD3bJoHl&index=2&ab_channel=CocoRaidCocoRaid)
+
 
 `/pnc projector create`
 
