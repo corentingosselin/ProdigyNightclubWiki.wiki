@@ -1,6 +1,6 @@
 
 Click to see the video tutorial
-[![TUTO](https://i.imgur.com/zhvz5Qr.png)](https://www.youtube.com/watch?v=r4A-fVBXUCQ)
+[![TUTO](https://i.imgur.com/zhvz5Qr.png)](https://www.youtube.com/watch?v=r4A-fVBXUCQ&list=PLl3zjDy9EZXOlSGR6Jbqk0cp0QD3bJoHl&index=1)
 
 
 The process is incredibly easy !
