@@ -51,7 +51,7 @@ The dragon is a bit glitched because of vanilla features
 * PARTICLE
 
 This is a special section  
-You can get more detailed with particle-option here
+You can get more information for particle-option here
 
 # Default direction
 
