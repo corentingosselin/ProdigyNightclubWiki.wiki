@@ -14,6 +14,7 @@ Want to see ProdigyNightclub stats ? [here](https://bstats.org/plugin/bukkit/Pro
     * [Configuration](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Projector-Configuration)
     * [Groups](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Groups)
     * [Rotations](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Rotations)
+  * [Effect](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Effect)
   * [Staff](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Staff)
     * [Barman](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Barman)
   * [Record rotation](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Record-rotation)
