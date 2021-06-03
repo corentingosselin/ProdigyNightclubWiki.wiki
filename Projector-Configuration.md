@@ -51,8 +51,7 @@ The dragon is a bit glitched because of vanilla features
 * PARTICLE
 
 This is a special section  
-Right now the particle is only `FLAME`
-You will be able to configure in a next update
+You can get more detailed with particle-option here
 
 # Default direction
 
