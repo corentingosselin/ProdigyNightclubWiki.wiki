@@ -20,6 +20,7 @@ Want to see ProdigyNightclub stats ? [here](https://bstats.org/plugin/bukkit/Pro
   * [Scenarios](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Scenarios)
   * [Event](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Event)
      * [Ticket](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Ticket)
+  * [ParticleOption](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/ParticleOption)
   * [Useful commands](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Useful-Commands)
   * [Permissions](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Permissions)
   * [Language](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Language)
