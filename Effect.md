@@ -1,5 +1,7 @@
 Effects can be placed on any location, you can place unlimited number of effects
 
+[![TUTO](https://i.imgur.com/Qn3sGS4.png)](https://www.youtube.com/watch?v=uEjtHo8XWsg&list=PLl3zjDy9EZXOlSGR6Jbqk0cp0QD3bJoHl&index=6&ab_channel=CocoRaid)
+
 # Create new effect
 
 Simply use /pnc effect create <effect>. 
