@@ -51,7 +51,8 @@ The dragon is a bit glitched because of vanilla features
 * PARTICLE
 
 This is a special section  
-You can get more information for particle-option here
+You can get more information for particle-option [here](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/ParticleOption)
+
 
 # Default direction
 
