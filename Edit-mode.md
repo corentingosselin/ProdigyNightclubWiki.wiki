@@ -7,7 +7,7 @@ You can now left-click in staff member or projector to get their id.
 When you click, a 3D menu spawns in front of you.
 You can use it to move or delete the element.
 
-You can use the white item with arrows, to enter in follow mode, so the element is moving where you are looking.
+You can use the white item with arrows, to enter in follow mode, so the element is moving where you are looking.  
 When you think your element has a good location, just click left click in the air
 
 # Save edition
