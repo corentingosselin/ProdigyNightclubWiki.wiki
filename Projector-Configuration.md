@@ -1,26 +1,37 @@
-```projectors:
-  '0':
-    location:
-      ==: org.bukkit.Location
-      world: world
-      x: -36.64874124814787
-      y: 75.13339545380627
-      z: 518.0892830505735
-      pitch: -7.7999997
-      yaw: 3.449585
-    default-distance: 30.0
-    default-laserType: DRAGON
-  '1':
-    location:
-      ==: org.bukkit.Location
-      world: world
-      x: -41.304096265640915
-      y: 75.07899777493256
-      z: 518.8246644729284
-      pitch: -10.353181
-      yaw: 355.94824
-    default-distance: 30.0
-    default-laserType: GUARDIAN
+```
+'0':
+  location:
+    ==: org.bukkit.Location
+    world: world
+    x: -193.50015586337204
+    y: 11.527555330846475
+    z: 105.30742106345244
+    pitch: 12.749793
+    yaw: 122.67857
+  default-laserType: GUARDIAN
+  default-laserDistance: 30.0
+  particle-option:
+    type: end_rod
+    direction: 0.0;0.0;0.0
+    speed: 0.0
+    amount: 0
+'1':
+  location:
+    ==: org.bukkit.Location
+    world: world
+    x: -189.07383710950148
+    y: 11.527555330846475
+    z: 101.35619548073733
+    pitch: 12.599783
+    yaw: 103.32854
+  default-laserType: GUARDIAN
+  default-laserDistance: 30.0
+  particle-option:
+    type: end_rod
+    direction: 0.0;0.0;0.0
+    speed: 0.0
+    amount: 0
+
 ```
 
 This is `projector.yml` inside each nightclub folder created
