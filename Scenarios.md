@@ -98,4 +98,4 @@ Just add the loop field to true:
 ```
 
 You want the scenario to start automatically when the server is starting ?  
-Just name your scenario default.yml
+Just name your scenario `default.yml`
