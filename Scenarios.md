@@ -71,4 +71,31 @@ This rotation expires in 3 seconds.
 If you are not inside a nightclub, or you want to execute this command via console,  
 Please use: `/pnc scenario [nightclubName] start <scenarioName>`
 
+# Additional Informations
 
+You want to create an infinite scenario ?   
+Just add the loop field to true:
+
+```
+
+{
+  "loop": true,
+  "end": 200,
+  "frames": [
+    {
+      "time": 0,
+      "projectorActions": [
+        {
+          "projectors":"0,1,2",
+          "rotation": {
+            "duration": 10,
+            "name":"upAndDown"
+          }
+        }
+      ]
+    }
+  ]...
+```
+
+You want the scenario to start automatically when the server is starting ?  
+Just name your scenario default.yml
