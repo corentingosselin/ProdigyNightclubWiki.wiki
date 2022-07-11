@@ -30,7 +30,7 @@ You can play the music via commandblock with:
 
 I recently saw a really useful website to make your own resourcepack with custom musics:    
 https://spartacus04.github.io/jext-reborn/.  
-Then upload your resourcepack zipped (be careful zip files and not a folder with files inside).  
+Then upload your resourcepack zipped on any website you want, I personally host it on dropbox(be careful zip files and not a folder with files inside).  
 You must get a direct download link otherwise the plugin would not be able to set the resourcepack to your players.  
 
 You must now report your musics inside music.yml file:   
