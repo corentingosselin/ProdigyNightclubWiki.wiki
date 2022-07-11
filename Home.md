@@ -19,6 +19,7 @@ Want to see ProdigyNightclub stats ? [here](https://bstats.org/plugin/bukkit/Pro
   * [Effect](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Effect)
   * [Staff](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Staff)
     * [Barman](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Barman)
+    * [Bouncer](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Bouncer)
   * [Scenarios](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Scenarios)
   * [Event](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Event)
      * [Ticket](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Ticket)
