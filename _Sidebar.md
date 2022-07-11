@@ -13,6 +13,7 @@
   * [Scenarios](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Scenarios)
   * [Event](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Event)
      * [Ticket](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Ticket)
+  * [Musics](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Musics)
   * [Commandblock](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Commandblock)
   * [ParticleOption](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/ParticleOption)
   * [Useful commands](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Useful-Commands)
