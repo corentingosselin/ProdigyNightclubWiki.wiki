@@ -11,6 +11,7 @@ example: `/pnc staff create barman`
 # Available staff types
 
 * [Barman](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Barman)
+* [Bouncer](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Bouncer)
 
 # Some commands
 
