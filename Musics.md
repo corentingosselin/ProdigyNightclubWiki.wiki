@@ -18,7 +18,7 @@ Go where you want the player to be teleported (must be outside the nightclub), t
 
 # Commands
 
-/pnc music play <musicName>.  
+/pnc music play <musicName>    
 /pnc music playlist <loop(true/false)>   
 If loop is true, the music will start over after reaching the last music to listen.   
 /pnc music stop.  
