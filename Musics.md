@@ -24,7 +24,7 @@ If loop is true, the music will start over after reaching the last music to list
 /pnc music stop.  
 
 You can play the music via commandblock with:   
-/pnc music play <nightclub> <musicName>
+/pnc music play 'nightclub' 'musicName'
 
 # Make your own resourcepack with custom musics
 
