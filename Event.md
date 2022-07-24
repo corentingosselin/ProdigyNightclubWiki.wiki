@@ -9,7 +9,7 @@ Thanks to event feature, you can schedule your own events inside a nightclub !
 example if you are outside the nightclub:  
 `pnc event create mynightclub test &6Test 05/05/2021 20:00:00 05/05/2021 21:00:00 1000 100`
 
-example if you are inside the nightclub:
+example if you are inside the nightclub:   
 `pnc event create test &6Test 05/05/2021 20:00:00 05/05/2021 21:00:00 1000 100`.  
 
 
