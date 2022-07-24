@@ -31,6 +31,15 @@ This section is dedicated for users.
 
 > This opens a menu with all of your tickets
 
+# Permissions:
+
+```
+pnc.ticket.buy
+pnc.ticket.sell
+pnc.ticket.purchase
+pnc.ticket.view
+```
+
 
 # Need to change the ticket command ?
 
