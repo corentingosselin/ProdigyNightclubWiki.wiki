@@ -7,6 +7,7 @@
     * [Rotations](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Rotations)
     * [Record rotation](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Record-rotation)
   * [Effect](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Effect)
+    * [Groups](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Effect-Groups)
   * [Staff](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Staff)
     * [Barman](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Barman)
     * [Bouncer](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Bouncer)
