@@ -43,7 +43,7 @@ You can also use the editor mode:
 
 if your effects are in place:
 * `/pnc edit start <effectType>` 
-Then select all projectors you need as a group.
+Then select all effect with right click you need as a group.
 * `/pnc group projector create <groupName>` 
 * `/pnc edit save` 
  
