@@ -37,6 +37,9 @@ play the group effect: `pnc effect group start test`
 
 If your group is composed with particle effect type you can change on the fly:
 `/pnc effect group particle toggle test smoke`  
+`smoke`is a custom particle defined here (inside particles.yml file):   
+![image](https://user-images.githubusercontent.com/8132994/222520592-dec96f5a-3e14-4b8f-adac-31f827c8f0e1.png)
+
 
 
 You can also use the editor mode:
