@@ -16,7 +16,7 @@ this field only works with movable particles (example: flame, end_rod, firework,
 
 # Colorable particles
 
-`dust, ambient_entity_effect, entity_effect`.  
+`redstone, ambient_entity_effect, entity_effect`.  
 
 Add section:  
 `color: r;g;b`
@@ -27,7 +27,7 @@ example:
 
 ```
   particle-option:
-    type: dust
+    type: redstone
     color: 255;0;255
     direction: 0.0;0.0;0.0
     speed: 0.0
