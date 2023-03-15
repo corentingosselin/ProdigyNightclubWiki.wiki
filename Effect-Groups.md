@@ -47,7 +47,7 @@ You can also use the editor mode:
 if your effects are in place:
 * `/pnc edit start <effectType>` 
 Then select all effect with right click you need as a group.
-* `/pnc group projector create <groupName>` 
+* `/pnc group effect create <groupName>` 
 * `/pnc edit save` 
  
 ### You don't like the group ? No problem remove it:
