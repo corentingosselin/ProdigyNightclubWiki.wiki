@@ -11,7 +11,7 @@
   * [Staff](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Staff)
     * [Barman](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Barman)
     * [Bouncer](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Bouncer)
-  * [Scenarios](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Scenarios)
+  * [AutoMode](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Automode)
   * [Event](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Event)
      * [Ticket](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Ticket)
   * [Musics](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Musics)
