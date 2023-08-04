@@ -21,7 +21,9 @@ Want to see ProdigyNightclub stats ? [here](https://bstats.org/plugin/bukkit/Pro
   * [Staff](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Staff)
     * [Barman](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Barman)
     * [Bouncer](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Bouncer)
-  * [Automode](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Automode)
+    * [Guard](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Guard)
+    * [DJ/Dancer](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/DJ-&-DANCERS)
+  * [AutoMode](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Automode)
   * [Event](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Event)
      * [Ticket](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Ticket)
   * [Musics](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Musics)
@@ -32,6 +34,9 @@ Want to see ProdigyNightclub stats ? [here](https://bstats.org/plugin/bukkit/Pro
   * [Language](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Language)
   * [Developper API](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Developper-API)
   * [Frequently Asked Questions](https://github.com/corentingosselin/ProdigyNightclubWiki/wiki/Frequently-Asked-Questions)
+
+
+
 
 # You have any question you could not find the answer ?  
 
