@@ -154,7 +154,7 @@ daft_punk:
     type: AIR
 ```
 
-### Play the dj / dancers.  
+# Play the dj / dancers.  
 
 By default moving staff are not spawned,   
  
