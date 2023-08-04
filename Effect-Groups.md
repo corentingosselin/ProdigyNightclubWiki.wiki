@@ -5,51 +5,43 @@ This is a file example of projectors group `groups.yml`:
 
 # Example:
 
-effects:
-  test:
-    particle: '0'
-    cube: '0'
-  smoke_scene:
-    particle: 36,37,38,64,35,34,33,32,31
+ACTION_POINTS:
+  scene: 0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68
+  left_right_scene: 72,71
+
 
 # ect
 ```
 
 # Informations
 
-- Groups are useful to start/stop multiple effects with a simple name  
-So you can start effects like this: `/pnc effect group start <groupName>`  
-Or toggle particle effect grouped with custom params on the fly: `/pnc effect group particle toggle <groupName> <particleType>`  
-<particleType> is a custom particle configured in particles.yml file
-
-- Effect id must be present inside the nightclub  
-
-- Please avoid using same id in different groups
-
-# Commands
-
-### Don't want to configure boring file ?  
-
-You can use commands:  
-* `/pnc effect group create <groupName> <ids>`  
-example: `pnc effect group create test 0,1,2`
-play the group effect: `pnc effect group start test`
-
-If your group is composed with particle effect type you can change on the fly:
-`/pnc effect group particle toggle test smoke`  
-`smoke`is a custom particle defined here (inside particles.yml file):   
-![image](https://user-images.githubusercontent.com/8132994/222520592-dec96f5a-3e14-4b8f-adac-31f827c8f0e1.png)
-
-
-
-You can also use the editor mode:
-
-if your effects are in place:
-* `/pnc edit start <effectType>` 
-Then select all effect with right click you need as a group.
-* `/pnc group effect create <groupName>` 
-* `/pnc edit save` 
+### What are actionpoints ?  
  
-### You don't like the group ? No problem remove it:
-`/pnc effect group remove <groupName>`
+ActionPoint is the new system to display any effect,   
+Now you can play any effect on the same point, it makes the process easier to setup and play effects.    
+
+
+- Groups are useful to start/stop multiple effects with a simple name  
+So you can start effects like this: `/pnc actionpoint group start <groupName>`   
+
+You can create some action point group, for example if you have many actionpoint to place to display line of smoke effect, you can use /pnc actionpoint record.   
+
+then left_click on each block you need the new action point, save this with: pnc actionpoint record save <groupName>.   
+
+your group is ready, you can start this with: / pnc actionpoint group start <groupName> <effectOption>.  
+
+### Action group using editor mode.  
+
+Go in edition mode: /pnc edit start.  
+Select the actionpoints you need.  
+/pnc actionpoint group create <groupName>.  
+
+Remove group:
+/pnc actionpoint group remove <groupName>
+
+Stop group or individual:
+/pnc actionpoint group stop <groupName>
+/pnc actionpoint stop <id>
+
+
 
