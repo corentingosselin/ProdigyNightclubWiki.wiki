@@ -2,7 +2,12 @@
 
 it's one of the most important feature, because the plugin will automatically choose effects, projectors rotations, visuals to create unique show automatically.
 
-Just configure the automode.yml:
+Just configure the automode.yml:    
+
+preferedGroupRotations section helps the automode to chose which rotation can be selected on a specific group.   
+preferedEffectOptions section has 2 parts:   
+ - The group part helps the automode to chose which effect are allowed to be played.
+ - The ids part mentions only effect type because it select random one. For example id 73 actionpoint will only play lightning effect. If there are multiple lightning effect in the configuration, it will take a random one.
 
 ```
 preferedGroupRotations:
