@@ -6,6 +6,25 @@ You can check the effect.yml config file:
 
 ```
 # Create your own effect options
+
+magneticfield:
+  magneticfield-default:
+    particleOption: simple_end_rod
+    radius: 30
+    renderSpeed: 40
+    speed: 2.5
+  magneticfield-reverse:
+    particleOption: simple_end_rod
+    radius: 5
+    renderSpeed: 40
+    speed: 2.5
+border:
+  border-default:
+    renderSpeed: 0
+    speed: 1000
+    firstSize: 80
+    targetSize: 200
+    timeOffset: 100
 lightning:
   lightning-default:
     renderSpeed: 20
@@ -14,6 +33,16 @@ sphere:
     renderSpeed: 0
     rotation: false
     radius: 5
+    particleOption: simple_end_rod
+  sphere-glow:
+    renderSpeed: 0
+    rotation: false
+    radius: 5
+    particleOption: cloud_glow
+  sphere-rotation:
+    renderSpeed: 2
+    rotation: true
+    radius: 30
     particleOption: simple_end_rod
 pyramid:
   pyramid-default:
@@ -115,13 +144,13 @@ cyclone:
     radius: 20
     particleOption: glow
   cyclone-cloud-glow:
-    increaseRadius: 1.0
+    increaseRadius: 0.7
     renderSpeed: 0
     particleSpeed: 0.0
     rotation: false
     increaseHeight: 0.0
-    particleAmount: 12
-    radius: 20
+    particleAmount: 6
+    radius: 12
     particleOption: cloud_glow
   cyclone-colored:
     increaseRadius: 1.0
@@ -133,7 +162,7 @@ cyclone:
     radius: 20
     particleOption: colored
   cyclone-sonic:
-    increaseRadius: 1.0
+    increaseRadius: 0.1
     renderSpeed: 0
     particleSpeed: 0.0
     rotation: false
@@ -141,6 +170,7 @@ cyclone:
     particleAmount: 3
     radius: 10
     particleOption: sonic
+
 ```    
 
 # ActionPoints
