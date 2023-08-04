@@ -5,6 +5,8 @@ The guard !
 
 # Getting start
 
+The guard has a special permission to bypass kick: 'pnc.guard.bypass'
+
 Place your first guard where you want with: `/pnc staff create guard`.  
 You can place as many guard as you need. 
 
