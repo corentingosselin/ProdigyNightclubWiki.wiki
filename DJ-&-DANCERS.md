@@ -5,7 +5,7 @@ The Moving Staff !
 
 # Getting start
 
-Place your first guard where you want with: `/pnc staff create dj/dancer <armorpattern>`.  
+Place your first guard where you want with: `/pnc staff create dj/dancer`.  
 You can place multiple dancers and multiple djs
 
 The only difference between dj and dancer is movement, dj has special movement to look like a real dj.
@@ -161,8 +161,8 @@ By default moving staff are not spawned,
 You can only play them with /pnc staff play <DJ/DANCER> <id> <armor_pattern>.  
 You can stop with /pnc staff stop <DJ/DANCER> <id>.  
 
-You can start multiple dancers using /pnc staff play dancers <ids> <armor_pattern>.   
-<ids> is for example 0,1,2,3 ect
+You can start multiple dancers using /pnc staff play dancers <ids> <armor_pattern> <ids>    
+ids for example 0,1,2,3 ect
 
 
 
