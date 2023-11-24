@@ -158,7 +158,7 @@ daft_punk:
 
 By default moving staff are not spawned,   
  
-You can only play them with `/pnc staff play <DJ/DANCER> <id> <armor_pattern> `
+You can only play them with `/pnc staff play <DJ/DANCER> <id> <armor_pattern> `.    
 You can stop with `/pnc staff stop <DJ/DANCER> <id> `
 
 You can start multiple dancers using 
