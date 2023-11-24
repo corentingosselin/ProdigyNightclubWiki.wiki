@@ -161,7 +161,8 @@ By default moving staff are not spawned,
 You can only play them with /pnc staff play <DJ/DANCER> <id> <armor_pattern>.  
 You can stop with /pnc staff stop <DJ/DANCER> <id>.  
 
-You can start multiple dancers using /pnc staff play dancers <ids> <armor_pattern> <ids>    
+You can start multiple dancers using 
+`/pnc staff play dancers <ids> <armor_pattern> <ids>`  
 ids for example 0,1,2,3 ect
 
 
