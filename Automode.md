@@ -62,6 +62,10 @@ preferedEffectOptions:
     dome: '69'
     cyclone: '73,70'
     sphere: '69'
+
+disabledVisuals:
+    - randomparticle
+    - moongravity
 ```
 
 And use /pnc nightclub automode 
